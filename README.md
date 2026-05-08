@@ -49,8 +49,8 @@ Model-Driven Engineering · Generative AI · LLM integration · AI agents &amp; 
 ---
 
 <p align="center">
-  <img alt="Armen's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=ArmenSl&show_icons=true&hide_border=true&bg_color=07090f&title_color=22d3ee&icon_color=8b5cf6&text_color=e8ecf3&ring_color=f472b6">
-  <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArmenSl&layout=compact&hide_border=true&bg_color=07090f&title_color=22d3ee&text_color=e8ecf3">
+  <img alt="Armen's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=ArmenSl&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true&count_private=true">
+  <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArmenSl&layout=compact&hide_border=true&theme=tokyonight&langs_count=8">
 </p>
 
 ---
